@@ -4,7 +4,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yashaswinidinesh/always-on-harness/blob/main/HarnessDemo.ipynb)
 
-**Video walkthrough:** PASTE_VIDEO_LINK_HERE
+**Video walkthrough:** [Watch the demo](https://drive.google.com/file/d/1u9_XGQoCPosgTFrSc36An9EMQrm035p9/view?usp=share_link)
 
 A minimal, always-on personal agent harness — the scaffolding that lets
 an agent live on a server instead of answering one prompt at a time.
